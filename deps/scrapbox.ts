@@ -1,4 +1,5 @@
 export type {
+  ErrorLike,
   MemberProject,
   NotFoundError,
   NotLoggedInError,
@@ -6,11 +7,8 @@ export type {
   NotMemberProject,
   Page,
   RelatedPage,
-  Scrapbox,
   SearchedTitle,
-} from "https://raw.githubusercontent.com/scrapbox-jp/types/0.0.8/mod.ts";
-import type {
-  ErrorLike,
-  Page,
-} from "https://raw.githubusercontent.com/scrapbox-jp/types/0.0.8/mod.ts";
+} from "jsr:@cosense/types@0.12.0/rest";
+export type { Scrapbox } from "jsr:@cosense/types@0.12.0/userscript";
+import type { Page } from "jsr:@cosense/types@0.12.0/rest";
 export type Line = Page["lines"][0];
